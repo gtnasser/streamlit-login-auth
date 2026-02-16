@@ -1,0 +1,8 @@
+# DISPLAY
+APPNAME = "Sistema Corporativo"
+
+# DEPLOY
+VERSION = "2.0.1"
+RELEASE = "2026-02-15"
+DOC = "GMUD-2026-045"
+
